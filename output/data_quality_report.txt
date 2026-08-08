@@ -1,0 +1,30 @@
+DATA QUALITY REPORT
+============================================================
+
+[customers.csv]
+  Total rows loaded:            600
+  Duplicate rows removed:       0
+  Invalid emails found:         10
+  Invalid email customer_ids:   ['53', '92', '140', '207', '237', '256', '448', '462', '539', '578']
+
+[products.csv]
+  Total rows loaded:            120
+  Product names normalized:     55
+  Negative cost_price rows:     0
+
+[orders.csv]
+  Total rows loaded:            1500
+  Wrong-format dates fixed:     108
+  Unparseable dates (NaT):      0
+  Missing customer_id (NULL):   78
+  Invalid status rows:          0
+
+[order_items.csv]
+  Total rows loaded:            3200
+  Negative quantity (returns):  99
+  Out-of-range discount_percent:0
+  Orphan rows (bad order_id):   25
+  Sample orphan order_ids:      [2657, 2732, 3094, 3942, 3981, 4000, 4313, 4340, 4385, 4393]
+
+============================================================
+Cleaned files written to data/cleaned/

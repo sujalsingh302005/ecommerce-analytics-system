@@ -1,0 +1,15 @@
+
+=== TOP 10 CUSTOMERS BY LIFETIME ORDER VALUE ===
+
+|   Customer ID | Name              |   Lifetime Value |
+|---------------|-------------------|------------------|
+|           547 | Vikram Chatterjee |          24051.2 |
+|           387 | Mason Gupta       |          22964.7 |
+|           212 | Sneha Das         |          22893.4 |
+|           109 | Ava Smith         |          20533.1 |
+|            64 | Ananya Wilson     |          18896.1 |
+|           340 | Mason Rao         |          18122   |
+|           426 | Pooja Wilson      |          17734   |
+|            46 | Emma Verma        |          17636.7 |
+|           563 | Sophia Clark      |          17045.1 |
+|           424 | Sanjay Brown      |          16503.4 |

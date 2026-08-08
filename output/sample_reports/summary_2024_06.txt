@@ -1,0 +1,15 @@
+
+=== MONTHLY SUMMARY REPORT: 2024-06-01 to 2024-06-30 ===
+
+Total Orders:      35   (+0.0% vs previous period)
+Total Revenue:     $54,643.61   (-33.98% vs previous period)
+Unique Customers:  34   (+6.25% vs previous period)
+
+Top 3 Products (2024-06-01 to 2024-06-30):
+| Product                     |   Units Sold |   Revenue |
+|-----------------------------|--------------|-----------|
+| Books Non-Fiction Item 16   |            9 |   5338.38 |
+| Home Bedding Item 30        |            8 |   3297.31 |
+| Electronics Laptops Item 22 |            5 |   2935.69 |
+
+(Compared with previous period: 2024-05-02 to 2024-05-31)
